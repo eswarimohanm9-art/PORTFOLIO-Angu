@@ -1,1 +1,79 @@
-
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angaeaswari.M | Mobile App Developer Portfolio</title>
+<meta name="claude:search" content="Personal developer portfolio of Angaeaswari.M, a Flutter and mobile app developer. Browse skills, internships, projects and education, and prepare a contact message. Purple aurora design with dark and light modes.">
+<meta name="description" content="Angaeaswari.M, Mobile App Developer (Flutter and AI Integration) in Chennai. Skills, internships, projects and education.">
+<meta property="og:title" content="Angaeaswari.M | Mobile App Developer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="nav">
+  <a class="brand" href="#home"><b>AM</b><span><small>PORTFOLIO</small>Angaeaswari.M</span></a>
+  <nav id="menu" aria-label="Main"></nav>
+  <div class="tools">
+    <span class="social"></span>
+    <button id="theme" type="button" aria-label="Switch light or dark mode">◐</button>
+    <button id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="photo"><img src="assets/profile.png" alt="Portrait of Angaeaswari.M" width="360" height="360"></div>
+  <div>
+    <p class="hello">Hello, I'm</p>
+    <h1>Angaeaswari.M</h1>
+    <p class="title">Mobile App Developer | Flutter &amp; AI Integration</p>
+    <p class="typing" aria-hidden="true"><span id="role">Mobile App Developer</span></p>
+    <p>I am an Information Technology undergraduate with hands-on experience in Flutter-based mobile application development, responsive UI design, backend integration and AI-powered application features.</p>
+    <p>I am passionate about building reliable, intuitive and scalable mobile applications that solve real-world problems, and I am seeking opportunities to contribute to innovative software teams.</p>
+    <div class="actions"><a class="btn" href="#projects">View My Project</a><button class="btn ghost" id="resume" type="button">Download Resume</button><a class="btn ghost" href="#contact">Contact Me</a></div>
+    <div class="social"></div>
+  </div>
+</section>
+<section id="about">
+  <h2>Building Intelligent Mobile Experiences</h2>
+  <p>I am currently pursuing a Bachelor of Technology in Information Technology at Prathyusha Engineering College, with a CGPA of 8.24/10.</p>
+  <p>My primary focus is mobile application development using Flutter and Dart. Through internships and practical projects, I have gained experience in mobile UI development, REST API integration, database connectivity, testing, debugging and AI chatbot integration.</p>
+  <p>I enjoy turning ideas into functional applications by combining modern technologies, thoughtful design and practical problem-solving.</p>
+  <p class="muted">Chennai, Tamil Nadu, India · English and Tamil · Drawing and Photography</p>
+  <div class="grid four"><div class="card">📱 <h3>Mobile Application Development</h3></div><div class="card">🧩 <h3>Flutter Development</h3></div><div class="card">🔗 <h3>Backend Integration</h3></div><div class="card">✨ <h3>AI-Powered Applications</h3></div></div>
+</section>
+<section id="skills"><h2>Technical Skills</h2><div class="grid" id="skillGrid"></div></section>
+<section id="experience"><h2>Internship Experience</h2><div class="timeline" id="expList"></div></section>
+<section id="projects"><h2>Featured Project</h2><div class="grid" id="projectGrid"></div></section>
+<section id="education"><h2>Education</h2><div class="timeline" id="eduList"></div></section>
+<section id="certifications" hidden><h2>Certifications</h2><div class="grid" id="certGrid"></div></section>
+<section id="strengths"><h2>Professional Strengths</h2><ul class="chips big" id="strengthList"></ul></section>
+<section id="contact">
+  <h2>Let's Build Something Meaningful</h2>
+  <p>I am open to mobile application development opportunities, internships and professional collaborations. Feel free to connect with me.</p>
+  <div class="contact">
+    <div class="card"><h3>Reach me</h3><p id="mailText"></p><button class="btn ghost" id="copyMail" type="button">Copy email</button><div class="social"></div><p class="muted" id="missing"></p></div>
+    <form class="card" id="form" novalidate>
+      <label>Full Name<input name="name" autocomplete="name" required></label>
+      <label>Email Address<input name="email" type="email" autocomplete="email" required></label>
+      <label>Subject<input name="subject" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit">Send Message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <h3>Angaeaswari.M</h3><p>Mobile App Developer | Flutter &amp; AI Integration</p>
+  <div class="social"></div><nav id="footNav" aria-label="Footer"></nav>
+  <p class="muted">Designed and Developed by Angaeaswari.M</p>
+  <a class="btn ghost" href="#home">↑ Back to top</a>
+</footer>
+<dialog id="modal"><div id="modalBody"></div><form method="dialog"><button class="btn">Close</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
